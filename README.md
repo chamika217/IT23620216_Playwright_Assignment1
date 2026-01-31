@@ -9,3 +9,15 @@ Test cases are **data-driven** and loaded dynamically from an **Excel spreadshee
 
 ## Project Structure
 
+T23620216/
+├─ tests/
+│ ├─ positive.spec.js
+│ └─ example.spec.ts (optional)
+├─ screenshots/
+├─ IT23620216_TestCases.xlsx
+├─ IT23620216_GitHub_Link.txt
+├─ package.json
+├─ package-lock.json
+├─ playwright.config.ts
+└─ README.md
+
